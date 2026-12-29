@@ -1,0 +1,13 @@
+# Build trees
+build/
+build_vst3/
+build_win/
+dist/
+
+# Rendered demos and installers
+*.wav
+*.exe
+
+# Python caches (scripts/tools)
+__pycache__/
+*.pyc

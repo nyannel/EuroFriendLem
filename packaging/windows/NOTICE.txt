@@ -1,0 +1,9 @@
+EuroFriend Lem
+==============
+
+VST3 singing instrument. Vocal material is rendered from the
+Lem the Shapeshifter singing corpus by wik_wav, used under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/), with modifications
+(unit selection, pitch/time processing, concatenation and mixing).
+The bundled voice bank is derived from those recordings; see the
+original corpus LICENSE for the attribution and voicebank terms.
